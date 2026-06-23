@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Food Ordering System</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    padding:20px;
+}
+
+.container{
+    max-width:900px;
+    margin:auto;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+select,button,input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+}
+
+.menu-item{
+    display:flex;
+    justify-content:space-between;
+    padding:10px;
+    border-bottom:1px solid #ddd;
+}
+
+button{
+    background:#28a745;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#218838;
+}
+
+#summary{
+    margin-top:20px;
+    padding:15px;
+    background:#f9f9f9;
+    border-radius:5px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🍔 Food Ordering System</h1>
+
+    <label>Select Day</label>
+    <select id="daySelect">
+        <option>Monday</option>
+        <option>Tuesday</option>
+        <option>Wednesday</option>
+        <option>Thursday</option>
+        <option>Friday</option>
+        <option>Saturday</option>
+        <option>Sunday</option>
+    </select>
+
+    <label>Select Meal Type</label>
+    <select id="mealSelect">
+        <option>Breakfast</option>
+        <option>Lunch</option>
+        <option>Dinner</option>
+        <option>Snacks</option>
+        <option>Drinks</option>
+    </select>
+
+    <button onclick="showMenu()">Show Menu</button>
+
+    <div id="menu"></div>
+
+    <h3>Total Bill: ₹<span id="bill">0</span></h3>
+
+    <button onclick="confirmOrder()">Confirm Order</button>
+
+    <div id="summary"></div>
+</div>
+
+<script src="food.js"></script>
+
+</body>
+</html>
